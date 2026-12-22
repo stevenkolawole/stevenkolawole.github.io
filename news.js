@@ -1,7 +1,7 @@
 const NEWS_ITEMS = [
   `<strong>[Dec 2026]</strong> <a href="https://openreview.net/forum?id=VpsesG8S7U" target="_blank">EpiKV: Epiphany-Aware KV Cache Eviction Without the Attention Matrix</a> was accepted at ICLR 2027!`,
 
-  `<strong>[Dec 2026]</strong> We released <a href="https://stevenkolawole.github.io/firstlight/" target="_blank">FirstLight</a>! Small looped models bring real reasoning to phones and other everyday devices, but it's hard to know what they'll cost or if they work. FirstLight tells you both after just a few loops. Details in our new "Intelligence per Iteration" <a href="https://arxiv.org/abs/2611.39471" target="_blank">preprint</a>.`,
+  `<strong>[Dec 2026]</strong> We released <a href="https://stevenkolawole.github.io/firstlight/" target="_blank">FirstLight</a>! Small looped models bring real reasoning to phones and other everyday devices, but it's hard to know what they'll cost or if they work. FirstLight tells you both after just a few loops. Details in our new <a href="https://arxiv.org/abs/2611.39471" target="_blank">"Intelligence per Iteration"</a> preprint.`,
 
   `<strong>[Nov 2026]</strong> The report from our Deep Learning Indaba workshop is out: <a href="https://doi.org/10.5281/zenodo.24224514" target="_blank"><em>Whose Intelligence? Building Agentic AI without Frontier Model Dependency</em></a>. Proud of the ML Collective Africa team for getting this done!`,
 
