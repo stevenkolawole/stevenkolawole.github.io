@@ -1,15 +1,25 @@
 const NEWS_ITEMS = [
+  `<strong>[Dec 2026]</strong> <a href="https://openreview.net/forum?id=VpsesG8S7U" target="_blank">EpiKV: Epiphany-Aware KV Cache Eviction Without the Attention Matrix</a> was accepted at ICLR 2027!`,
+
+  `<strong>[Dec 2026]</strong> We released <a href="https://stevenkolawole.github.io/firstlight/" target="_blank">FirstLight</a>! Small looped models bring real reasoning to phones and other everyday devices, but it's hard to know what they'll cost or if they work. FirstLight tells you both after just a few loops. Details in our new <a href="https://arxiv.org/abs/2611.39471" target="_blank">preprint</a>.`,
+
+  `<strong>[Nov 2026]</strong> The report from our Deep Learning Indaba workshop is out: <a href="https://doi.org/10.5281/zenodo.24224514" target="_blank"><em>Whose Intelligence? Building Agentic AI without Frontier Model Dependency</em></a>. Proud of the ML Collective Africa team for getting this done!`,
+
+  `<strong>[Nov 2026]</strong> Honored to be selected as an <a href="https://openmined.org/research/grants/" target="_blank">OpenMined Research Grant</a> recipient, extending agreement-based cascading/model routing to frontier models!`,
+
+  `<strong>[Sep 2026]</strong> New preprint: <a href="https://arxiv.org/abs/2609.39277" target="_blank">A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models</a>, on why some looped models collapse when compressed, and how to predict and repair it.`,
+
   `<strong>[Jul 2026]</strong> We're organizing, with support from <a href="https://www.intron.io/" target="_blank">Intron</a> and <a href="https://adaptionlabs.ai/" target="_blank">Adaption Labs</a>, an <a href="https://ml-collective-africa.github.io/dl-indaba-2026/workshop-challenge" target="_blank">Agentic Voice AI Challenge</a> at our <a href="https://ml-collective-africa.github.io/dl-indaba-2026/" target="_blank">Deep Learning Indaba workshop</a>: voice agents that handle code-switched, multilingual speech across health, fintech, agriculture, legal aid, and other domains where it matters.`,
 
   `<strong>[Jun 2026]</strong> I'll be organizing a <a href="https://ml-collective-africa.github.io/dl-indaba-2026/" target="_blank">workshop</a> on building agentic AI in Africa, <em>Whose Intelligence? Building Agentic AI in Africa without Frontier Model Dependency</em>, at the <a href="https://deeplearningindaba.com/2026/" target="_blank">Deep Learning Indaba</a> (Lagos).`,
 
-  `<strong>[Jun 2026]</strong> I'll be teaching a skills session, <em>Doing ML Research from the Margins</em>, at the <a href="https://deeplearningindaba.com/2026/" target="_blank">Deep Learning Indaba</a> (Lagos).`,
+  `<strong>[Jun 2026]</strong> I'll be teaching a skills session, <em>Doing ML Research from the Margins</em>, at the <a href="https://deeplearningindaba.com/2026/" target="_blank">Deep Learning Indaba</a> (Lagos). <a href="https://github.com/stevenkolawole/talks-and-teaching/blob/main/2026-doing-ml-research-from-the-margins/slides.pdf" target="_blank">Slides</a>.`,
 
   `<strong>[May 2026]</strong> I'm starting my summer role on the inference optimization science team at <a href="https://amazon.jobs/content/en/teams/agi" target="_blank">AWS AGI Foundations</a>, working on speculative decoding for efficient inference. Fun times!`,
 
   `<strong>[May 2026]</strong> I gave a talk at <a href="https://indabaxng.github.io/" target="_blank">IndabaX Nigeria</a> (University of Ibadan): a state-of-the-art overview of efficient AI and what it means for Africa. <a href="https://docs.google.com/presentation/d/1hLY94AmWbORSOQo8Xk-oj_SaiN3G7MXg8w5jBZ2K01c/edit?usp=sharing" target="_blank">Slides</a>.`,
 
-  `<strong>[Apr 2026]</strong> I was selected to participate in the <a href="https://cfe.columbia.edu/content/mlss2" target="_blank">Machine Learning Summer School (MLSS)</a> at Columbia University, New York, fully funded.`,
+  `<strong>[Apr 2026]</strong> Excited to be selected for the <a href="https://cfe.columbia.edu/content/mlss2" target="_blank">Machine Learning Summer School (MLSS)</a> at Columbia University: two weeks in June on efficient LLMs and agentic AI, neurosymbolic AI, and RL for post-training!`,
 
   `<strong>[Mar 2026]</strong> I gave a guest lecture on model compression in CMU's <a href="https://wwcohen.github.io/10718_s2026/schedule.html" target="_blank">10-718: ML in Practice</a>. Check my slides <a href="https://docs.google.com/presentation/d/12VLlAMGHEKXrYzZC8YAQa4ncxrSlzmeL/edit?slide=id.p1#slide=id.p1" target="_blank">here</a>.`,
 
@@ -85,7 +95,7 @@ const NEWS_ITEMS = [
 
   `<strong>[May 2022]</strong> I am spending two weeks in Europe and visiting <a href="https://pycon.it/en" target="_blank">PyCon Italia</a> and speaking at <a href="https://2022.berlinbuzzwords.de/" target="_blank">Berlin Buzzwords</a> while at it.`,
 
-  `<strong>[Apr 2022]</strong> My <a href="https://www.ijcai.org/proceedings/2022/0855.pdf" target="_blank">publication</a> on Sign Language Understanding has been accepted as a conference demo at <a href="https://ijcai-22.org/" target="_blank">IJCAI</a>, AI for Social Good Track!`,
+  `<strong>[Apr 2022]</strong> My <a href="https://www.ijcai.org/proceedings/2022/0855.pdf" target="_blank">publication</a> on Sign Language Understanding has been accepted at the <a href="https://ijcai-22.org/" target="_blank">IJCAI 2022</a> Demo Track!`,
 
   `<strong>[Apr 2022]</strong> I will speak at <a href="https://2022.pycon.de/" target="_blank">PyConDE &amp; PyData Berlin</a> on my sign-to-speech work. See the video recording <a href="https://www.youtube.com/watch?v=X9JwoWccpYI" target="_blank">here</a>.`,
 
@@ -101,7 +111,7 @@ const NEWS_ITEMS = [
 
   `<strong>[Oct 2021]</strong> I am leaving my community role as the Campus Lead for AI+ FUNAAB as I resume the Community Lead role for my school's Google Developer Student Club.`,
 
-  `<strong>[Oct 2021]</strong> My work on sign language understanding won the 2nd Best Poster Award at <a href="https://www.datasciencenigeria.org/ai-bootcamp/" target="_blank">Data Science Nigeria's AI Bootcamp</a>.`,
+  `<strong>[Oct 2021]</strong> My work on sign language understanding won a Best Poster Award at <a href="https://www.datasciencenigeria.org/ai-bootcamp/" target="_blank">Data Science Nigeria's AI Bootcamp</a>.`,
 
   `<strong>[Oct 2021]</strong> My research internship with <a href="https://www.seqhubanalytics.com/" target="_blank">SeqHub Analytics LLC</a> is finally over.`,
 
